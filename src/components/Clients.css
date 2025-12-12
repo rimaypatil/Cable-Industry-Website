@@ -1,0 +1,23 @@
+.clients-section {
+    padding: 60px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    background-color: var(--color-white);
+}
+
+.clients-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    opacity: 0.6;
+}
+
+.client-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-gray-medium);
+    border: 2px dashed var(--color-gray-medium);
+    padding: 10px 30px;
+    border-radius: 4px;
+}

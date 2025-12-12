@@ -1,0 +1,195 @@
+/* Enquiry Page Styles */
+
+/* Hero */
+.enq-hero {
+    position: relative;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: var(--color-white);
+}
+
+.enq-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 37, 64, 0.85);
+    /* Stronger overlay for simple text */
+}
+
+.enq-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 700px;
+}
+
+.enq-hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: var(--color-white);
+}
+
+.enq-hero-content p {
+    font-size: 1.1rem;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* Form Section */
+.enquiry-form-section {
+    background-color: var(--color-gray-light);
+    min-height: 600px;
+    /* Ensure visual balance */
+}
+
+.form-card {
+    background: var(--color-white);
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    max-width: 800px;
+    margin: -80px auto 0;
+    /* Overlap hero slightly or distinct card */
+    margin: 0 auto;
+    /* Removed negative margin for cleaner stacked look asked in prompt */
+    position: relative;
+    z-index: 5;
+}
+
+.form-row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--color-primary);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: 0.3s;
+    background: #fdfdfd;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+    background: var(--color-white);
+    box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.1);
+}
+
+.form-submit {
+    margin-top: 30px;
+}
+
+.security-note {
+    margin-top: 15px;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+/* Success State */
+.success-message {
+    text-align: center;
+    padding: 40px;
+}
+
+.success-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.success-message h3 {
+    margin-bottom: 15px;
+    color: var(--color-primary);
+}
+
+.success-message button {
+    margin-top: 30px;
+}
+
+/* Contact Strip */
+.contact-strip {
+    padding: 20px 0;
+    border-top: 1px solid #eee;
+}
+
+.strip-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.strip-label {
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.strip-info {
+    display: flex;
+    gap: 30px;
+}
+
+.strip-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #555;
+    font-weight: 500;
+}
+
+.strip-item a:hover {
+    color: var(--color-secondary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .form-card {
+        padding: 30px 20px;
+    }
+
+    .strip-flex {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .strip-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

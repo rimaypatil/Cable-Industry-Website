@@ -1,0 +1,220 @@
+:root {
+  /* Brand Colors */
+  --color-primary: #004B87;
+  /* Industrial Blue */
+  --color-secondary: #FF7A00;
+  /* Safety Orange */
+
+  /* Text & Accents */
+  --color-text-dark: #2D2D2D;
+  /* Steel Grey */
+  --color-text-light: #E6E6E6;
+  /* Light Grey / Silver */
+  --color-gray-light: #F4F8FC;
+  /* Soft Blue Tint for backgrounds */
+  --color-gray-medium: #6F6F6F;
+  /* Cable Metallic Grey */
+  --color-white: #FFFFFF;
+  /* Clean White */
+
+  /* New Accents */
+  --color-accent-yellow: #F7C600;
+  /* Electric Yellow */
+
+  /* Typography */
+  --font-heading: 'Roboto', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --section-padding: 80px 20px;
+  --container-max-width: 1200px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-dark);
+  background-color: var(--color-white);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Utility Classes */
+/* Utility Classes - Replaced with Animated Button */
+/* Utility Classes */
+.btn {
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+.btn-primary {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+}
+
+.btn-primary:hover {
+  background-color: #e65a00;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid var(--color-white);
+  color: var(--color-white);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-white);
+  color: var(--color-primary);
+}
+
+.btn-outline {
+  border: 2px solid var(--color-secondary);
+  color: var(--color-secondary);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+}
+
+/* Legacy support helpers */
+.btn-primary {
+  /* Inherits from .btn */
+  display: inline-block;
+  /* Ensure non-empty for lint */
+}
+
+.btn-outline {
+  /* Override for outline if needed, but user asked to replace ALL */
+  background: transparent;
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: var(--color-gray-medium);
+  font-size: 1.1rem;
+}
+
+/* Global Breadcrumbs */
+.breadcrumbs {
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  opacity: 0.8;
+}
+
+.breadcrumbs a {
+  color: var(--color-white);
+  text-decoration: underline;
+}
+
+
+/* Responsive Global Styles */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 60px 20px;
+    --container-max-width: 100%;
+  }
+
+  body {
+    font-size: 16px;
+    /* Base size validation */
+  }
+
+  h1 {
+    font-size: 2.2rem !important;
+    /* Force override for hero titles */
+  }
+
+  h2 {
+    font-size: 1.8rem !important;
+  }
+
+  h3 {
+    font-size: 1.5rem !important;
+  }
+
+  .container {
+    padding: 0 15px;
+  }
+
+  .section-title {
+    margin-bottom: 30px;
+  }
+
+  .section-title h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --section-padding: 40px 15px;
+  }
+
+  h1 {
+    font-size: 1.8rem !important;
+  }
+}
